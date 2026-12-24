@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Logos Les Chryolles</title>
+<meta name="description" content="Dix propositions de logo pour Les Chryolles, hameau de montagne à Valmeinier.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--k:#2A1810;--c:#F8F3E6;--g:#B8860B;--s:#E9E0CC}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--c);color:var(--k);font:17px/1.4 "Crimson Text",Georgia,serif;overflow-x:clip}
+#app{height:100%;min-height:600px;max-width:1500px;margin:auto;padding:16px clamp(16px,2.5vw,36px);display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px}
+svg{display:block}h1,.n{font-family:Cinzel,Georgia,serif;font-weight:600;line-height:1.1;margin:0}h1{font-size:clamp(23px,2.6vw,34px)}
+header{display:flex;align-items:center;gap:20px;justify-content:space-between}header p{margin:4px 0 0;max-width:110ch}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}button:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.act{display:flex;gap:8px;flex:none}.act button{height:44px;min-width:44px;border:1px solid var(--k);border-radius:22px;display:grid;place-items:center}.act #pick{background:var(--k);color:var(--c);padding:0 20px}
+#tiles{display:grid;grid-template:minmax(0,1fr) minmax(0,1fr)/1.35fr 1.35fr .8fr;gap:12px}
+#tiles>div{position:relative;overflow:hidden;border-radius:10px;background:#fff}
+#t-tel{grid-area:1/3/3/4}
+#t-logo{display:grid;place-items:center;transition:background .2s}#big{position:absolute;inset:22px 22px 60px}#big svg{width:100%;height:100%}
+.sw{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:4px}.sw button{height:44px;padding:0 13px;border-radius:22px;font-size:16px}.sw [aria-pressed=true]{background:#8883;font-weight:600}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:10px 16px;background:var(--k);color:var(--c);font-size:16px}
+#t-site{display:flex;flex-direction:column}#t-insp .ph{height:calc(100% - 42px)}.tabs{background:#d5d0c4;padding:8px 10px 0;display:flex;flex:none}.tab{background:#fff;border-radius:9px 9px 0 0;padding:8px 14px;display:flex;gap:8px;align-items:center;font:13px system-ui,sans-serif;white-space:nowrap;overflow:hidden}
+.hd{flex:none;display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:var(--c)}.l{display:flex;align-items:center;gap:11px}.l .n{font-size:18px;white-space:nowrap}.l i{font-size:13px;display:block;margin-top:2px}
+.hero{flex:1;position:relative;display:grid;place-items:center;text-align:center;color:#fff}.hero .n{position:relative;font-size:clamp(20px,2.2vw,32px);padding:0 14px;text-shadow:0 1px 14px #000a}.hero::after{content:"";position:absolute;inset:0;background:#2A181059}.hero .n{z-index:1}
+.home{position:absolute;inset:0;background:linear-gradient(#2A1810b0,#2A181040);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;color:#fff;font-family:system-ui,sans-serif;text-align:center}.home b{font-weight:300;font-size:clamp(44px,5vw,68px);line-height:1}.home span{display:block;font-size:14px;margin-top:8px;text-shadow:0 1px 4px #000}.home svg{margin:auto}
+.pl{position:absolute;inset:0;margin:auto;width:min(78%,360px);height:min(70%,210px);background:linear-gradient(160deg,#48494b,#303134);border-radius:4px;box-shadow:0 10px 24px #000a,inset 0 1px #fff3;color:var(--c);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}.pl svg{height:58%;width:auto}.pl .n{font-size:21px}
+.pl::before,.pl::after{content:"";position:absolute;top:10px;width:8px;height:8px;border-radius:50%;background:#a9a69d}.pl::before{left:10px}.pl::after{right:10px}
+#th{display:grid;grid-template-columns:repeat(10,1fr);gap:8px}#th button{padding:9px 4px;border-radius:10px;display:grid;justify-items:center;gap:5px;font-size:14px;line-height:1.1;align-content:start}#th svg{width:clamp(36px,4.4vw,58px);height:auto}#th [aria-pressed=true]{background:#fff;box-shadow:0 0 0 2px var(--k)}
+#vues{display:none}
+@media(max-width:899px){#app{padding:12px 16px;gap:10px;grid-template-rows:auto auto minmax(0,1fr) auto;min-height:540px}header{display:grid;grid-template-columns:1fr auto;gap:2px 12px;min-height:122px;align-content:start}header>div:first-child{display:contents}h1{min-height:44px;display:flex;align-items:center;font-size:21px}header p{grid-area:2/1/3/3;font-size:16px;line-height:1.3;margin:0}.act #prev,.act #next{display:none}.act #pick{padding:0 15px}
+#vues{display:flex;justify-content:space-between;gap:2px}#vues button{height:44px;padding:0 7px;font-size:16px;border-bottom:3px solid transparent}#vues [aria-pressed=true]{border-color:var(--g);font-weight:600}
+#tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -16px;padding:0 16px;scroll-padding:0 16px}#tiles::-webkit-scrollbar{display:none}#tiles>div{flex:0 0 100%;scroll-snap-align:center}
+#th{grid-template-columns:repeat(5,1fr);gap:4px}#th button{padding:7px 2px;min-height:52px}#th span{display:none}#th svg{width:42px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div id="app"><header><div aria-live="polite"><h1 id="nom"></h1><p id="txt"></p></div><div class="act"><button id="prev" aria-label="Logo précédent">←</button><button id="next" aria-label="Logo suivant">→</button><button id="pick">Choisir ce logo</button></div></header>
+<div id="vues"></div><div id="tiles">
+<div id="t-logo"><div id="big"></div><div class="sw" id="sw"></div></div>
+<div id="t-insp"><img class="ph" id="ph" alt=""><div class="cap" id="cap"></div></div>
+<div id="t-tel"><img class="ph" src="fond.jpg" alt=""><div class="home"><b>9:41</b><div id="ico"></div></div></div>
+<div id="t-site"><div class="tabs"><div class="tab"><span id="fav"></span>Les Chryolles - Hameau de montagne</div></div><div class="hd"><div class="l"><span id="bar"></span><div><div class="n">Les Chryolles</div><i>Renaissance hameau · Valmeinier</i></div></div>Menu</div><div class="hero"><img class="ph" src="hamlet.jpg" alt=""><div class="n">Renaissance d’un hameau</div></div></div>
+<div id="t-mur"><img class="ph" src="mur.jpg" alt=""><div class="pl"><span id="plq" style="display:contents"></span><div class="n">Les Chryolles</div></div></div>
+</div><div id="th" role="group" aria-label="Choisir un logo"></div></div>
+<script src="marks.js"></script><script>{
+const K='#2A1810',C='#F8F3E6',G='#B8860B',Y='#E0A92E',$=i=>document.getElementById(i);
+const D=[['savoie','La croix de Savoie','Quatre carreaux rouges sous un toit bas : la croisée de la fenêtre dessine la croix blanche savoyarde.','Les fenêtres du chalet restauré'],
+['mouton','Le mouton','Les troupeaux faisaient vivre le hameau, et on y croise encore des moutons.','Moutons et berger aux Chryolles'],
+['fenetre','La fenêtre sur les sommets','Un linteau de bois, des pierres empilées, et la montagne dans l’ouverture.','Fenêtre d’une ruine d’Anchical'],
+['lauze','Le toit de lauze','La ferme vue de trois quarts, avec son toit de grandes pierres plates. Une lauze dorée : la dernière posée.','Pose de la toiture en lauze'],
+['cle','La clé du hameau','Une clé dont l’anneau est une ferme. Un signe d’accueil : ici, on vient séjourner.','La salle commune du chalet'],
+['cstone','Le C en pierre sèche','L’initiale du hameau montée comme un mur. Une pierre dorée : celle qu’on vient de reposer.','Reconstruction d’un mur, pierre par pierre'],
+['hamlet','Les trois fermes','Des toits larges et bas, étagés dans la pente et serrés les uns contre les autres. Une seule fenêtre est allumée : la vie est revenue.','Le hameau en août 2025'],
+['facade','Mi-crépi, mi-pierre','La vraie façade restaurée : crépi à gauche, pierre apparente à droite, long pan de toit en lauze.','Le chalet restauré'],
+['flower','L’épilobe','La fleur qui a poussé dans les ruines avant la reconstruction. Elle repousse la première, comme le hameau.','Épilobes devant les ruines d’Anchical'],
+['terr','Le médaillon des terrasses','La ferme découpée dans le ciel, posée sur les cultures en terrasses. Fonctionne comme un tampon ou une plaque.','Les murets des anciennes terrasses']];
+const A=k=>k=='flower'?['#8E3B5E','#E58DB0']:k=='savoie'?['#A3281F','#E2574A']:[G,Y],F=k=>window[k],M=(k,s,d)=>svg(F(k)(d?C:K,A(k)[d?1:0]),s);
+const tile=(k,s)=>`<svg viewBox="0 0 128 128" width="${s}" height="${s}"><rect width="128" height="128" rx="28" fill="${K}"/><g transform="translate(13 13) scale(.797)">${F(k)(C,A(k)[1],1)}</g></svg>`;
+const B=[['Couleur','#fff',k=>M(k,128)],['Sombre',K,k=>M(k,128,1)],['Une couleur','#E9E0CC',k=>svg(F(k)(K,k=='hamlet'?'#E9E0CC':K))]];
+const V=[['Logo','t-logo'],['Inspiration','t-insp'],['Mobile','t-tel'],['Site','t-site'],['Plaque','t-mur']];
+let i=0,b=0,timer;
+const press=(el,n)=>[...el.children].forEach((x,j)=>x.setAttribute('aria-pressed',j==n));
+function big(){$('big').innerHTML=B[b][2](D[i][0]);$('t-logo').style.background=B[b][1];$('sw').style.color=b==1?C:K;press($('sw'),b)}
+function show(n,h=1){i=(n+D.length)%D.length;const[k,t,x,c]=D[i];$('nom').textContent=t;$('txt').textContent=x;$('ph').src=k+'.jpg';$('ph').alt=c;$('cap').textContent='Inspiration : '+c[0].toLowerCase()+c.slice(1);
+ $('ico').innerHTML=tile(k,92)+'<span>Les Chryolles</span>';$('fav').innerHTML=tile(k,16);$('bar').innerHTML=M(k,40);$('plq').innerHTML=svg(F(k)(C,k=='hamlet'?'#3c3d3f':C));
+ big();press($('th'),i);$('pick').textContent='Choisir ce logo';if(h)history.replaceState(null,'','#'+k)}
+$('sw').innerHTML=B.map(x=>`<button>${x[0]}</button>`).join('');$('vues').innerHTML=V.map(x=>`<button>${x[0]}</button>`).join('');
+$('th').innerHTML=D.map(([k,t])=>`<button aria-label="${t}">${M(k,58)}<span>${t}</span></button>`).join('');
+[...$('sw').children].forEach((x,n)=>x.onclick=()=>{b=n;big()});[...$('th').children].forEach((x,n)=>x.onclick=()=>show(n));
+[...$('vues').children].forEach((x,n)=>x.onclick=()=>$('tiles').scrollTo({left:$(V[n][1]).offsetLeft-$('t-logo').offsetLeft,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
+const seen=()=>press($('vues'),Math.round($('tiles').scrollLeft/($('t-logo').offsetWidth+12)));$('tiles').addEventListener('scroll',seen,{passive:true});
+$('prev').onclick=()=>show(i-1);$('next').onclick=()=>show(i+1);addEventListener('keydown',e=>{if(e.key=='ArrowLeft')show(i-1);if(e.key=='ArrowRight')show(i+1)});
+$('pick').onclick=async()=>{const s='Logo Les Chryolles, mon choix : '+D[i][1];try{await navigator.clipboard.writeText(s);$('pick').textContent='Choix copié'}catch{$('pick').textContent='Copie impossible'}};
+const go=()=>show(Math.max(0,D.findIndex(d=>'#'+d[0]==location.hash)),0);addEventListener('hashchange',go);go();seen();
+}</script></body></html>
