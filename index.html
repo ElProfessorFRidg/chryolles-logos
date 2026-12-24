@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Logos Les Chryolles</title>
-<meta name="description" content="Onze propositions de logo pour Les Chryolles, hameau de montagne à Valmeinier.">
+<meta name="description" content="Douze propositions de logo pour Les Chryolles, hameau de montagne à Valmeinier.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -25,7 +25,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .home{position:absolute;inset:0;background:linear-gradient(#2A1810b0,#2A181040);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;color:#fff;font-family:system-ui,sans-serif;text-align:center}.home b{font-weight:300;font-size:clamp(44px,5vw,68px);line-height:1}.home span{display:block;font-size:14px;margin-top:8px;text-shadow:0 1px 4px #000}.home svg{margin:auto}
 .pl{position:absolute;inset:0;margin:auto;width:min(78%,360px);height:min(70%,210px);background:linear-gradient(160deg,#48494b,#303134);border-radius:4px;box-shadow:0 10px 24px #000a,inset 0 1px #fff3;color:var(--c);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}.pl svg{height:58%;width:auto}.pl .n{font-size:21px}
 .pl::before,.pl::after{content:"";position:absolute;top:10px;width:8px;height:8px;border-radius:50%;background:#a9a69d}.pl::before{left:10px}.pl::after{right:10px}
-#th{display:grid;grid-template-columns:repeat(11,1fr);gap:8px}#th button{padding:9px 4px;border-radius:10px;display:grid;justify-items:center;gap:5px;font-size:14px;line-height:1.1;align-content:start}#th svg{width:clamp(36px,4.4vw,58px);height:auto}#th [aria-pressed=true]{background:#fff;box-shadow:0 0 0 2px var(--k)}
+#th{display:grid;grid-template-columns:repeat(12,1fr);gap:8px}#th button{padding:9px 4px;border-radius:10px;display:grid;justify-items:center;gap:5px;font-size:14px;line-height:1.1;align-content:start}#th svg{width:clamp(36px,4.4vw,58px);height:auto}#th [aria-pressed=true]{background:#fff;box-shadow:0 0 0 2px var(--k)}
 #vues{display:none}
 @media(max-width:899px){#app{padding:12px 16px;gap:10px;grid-template-rows:auto auto minmax(0,1fr) auto;min-height:540px}header{display:grid;grid-template-columns:1fr auto;gap:2px 12px;min-height:122px;align-content:start}header>div:first-child{display:contents}h1{min-height:44px;display:flex;align-items:center;font-size:21px}header p{grid-area:2/1/3/3;font-size:16px;line-height:1.3;margin:0}.act #prev,.act #next{display:none}.act #pick{padding:0 15px}
 #vues{display:flex;justify-content:space-between;gap:2px}#vues button{height:44px;padding:0 7px;font-size:16px;border-bottom:3px solid transparent}#vues [aria-pressed=true]{border-color:var(--g);font-weight:600}
@@ -50,10 +50,11 @@ const D=[['savoie','La croix de Savoie','Quatre carreaux rouges sous un toit bas
 ['cstone','Le C en pierre sèche','L’initiale du hameau montée comme un mur. Une pierre dorée : celle qu’on vient de reposer.','Reconstruction d’un mur, pierre par pierre'],
 ['hamlet','Les trois fermes','Des toits larges et bas, étagés dans la pente et serrés les uns contre les autres. Une seule fenêtre est allumée : la vie est revenue.','Le hameau en août 2025'],
 ['hameau','Les trois fermes, fenêtre rouge','Les mêmes toits serrés dans la pente, avec la fenêtre allumée en rouge, la couleur de la Savoie.','Le hameau en août 2025','hamlet'],
+['croix','Les trois fermes, croix de Savoie','Les mêmes toits serrés dans la pente. La croisée de la fenêtre rouge dessine la croix blanche savoyarde.','Le hameau en août 2025','hamlet'],
 ['facade','Mi-crépi, mi-pierre','La vraie façade restaurée : crépi à gauche, pierre apparente à droite, long pan de toit en lauze.','Le chalet restauré'],
 ['flower','L’épilobe','La fleur qui a poussé dans les ruines avant la reconstruction. Elle repousse la première, comme le hameau.','Épilobes devant les ruines d’Anchical'],
 ['terr','Le médaillon des terrasses','La ferme découpée dans le ciel, posée sur les cultures en terrasses. Fonctionne comme un tampon ou une plaque.','Les murets des anciennes terrasses']];
-const A=k=>k=='flower'?['#8E3B5E','#E58DB0']:k=='hameau'?['#D0342A','#E2574A']:k=='savoie'?['#A3281F','#E2574A']:[G,Y],F=k=>window[k],M=(k,s,d)=>svg(F(k)(d?C:K,A(k)[d?1:0]),s);
+const A=k=>k=='flower'?['#8E3B5E','#E58DB0']:k=='hameau'||k=='croix'?['#D0342A','#E2574A']:k=='savoie'?['#A3281F','#E2574A']:[G,Y],F=k=>window[k],M=(k,s,d)=>svg(F(k)(d?C:K,A(k)[d?1:0]),s);
 const tile=(k,s)=>`<svg viewBox="0 0 128 128" width="${s}" height="${s}"><rect width="128" height="128" rx="28" fill="${K}"/><g transform="translate(13 13) scale(.797)">${F(k)(C,A(k)[1],1)}</g></svg>`;
 const B=[['Couleur','#fff',k=>M(k,128)],['Sombre',K,k=>M(k,128,1)],['Une couleur','#E9E0CC',k=>svg(F(k)(K,k.startsWith('ham')?'#E9E0CC':K))]];
 const V=[['Logo','t-logo'],['Inspiration','t-insp'],['Mobile','t-tel'],['Site','t-site'],['Plaque','t-mur']];
