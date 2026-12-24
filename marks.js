@@ -23,6 +23,9 @@ function hamlet(c,w,small){const g=small?4.5:3.2,t=small?9:7,B=112;
   o+=`<mask id="${id}${i}" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128"><path fill="#fff" d="M0 0h128v128H0z"/>${front}</mask><g mask="url(#${id}${i})" fill="${c}"><path d="${h.roof}"/><path fill-rule="evenodd" d="${h.body}${holes}"/></g>`});
  return o+`<path fill="${w}" d="${small?sq(35,86,15):sq(33.5,65,9,10)}"/>`}
 
+// A bis — même dessin, fenêtre rouge Savoie (la couleur est passée par la page)
+function hameau(c,w,small){return hamlet(c,w,small)}
+
 // B — le C en pierre sèche
 function cstone(c,w,small){const q=(r,a)=>[64+r*Math.cos(a*Math.PI/180),64+r*Math.sin(a*Math.PI/180)],g=small?5.5:3.6,rr=small?3:2.6;
  const O=60,I=small?25:27, J=small?[-50,-100,-153,-207,-260,-310]:[-50,-84,-121,-155,-193,-231,-272,-310];
@@ -98,4 +101,4 @@ function savoie(c,w,small){const e=(X,d)=>10+Math.abs(X-64)*S+d,t=small?12:9,g=s
 function cle(c,w,small){const h=farm({x:64,y:4,l:small?20:24,r:small?108:104,b:small?58:54,t:small?9:7,o:small?7:6},small?4:3);
  return `<path fill="${c}" d="${h.roof}"/><path fill="${c}" fill-rule="evenodd" d="${h.body}${small?sq(55,34,18,14):sq(57,30,14,14)}"/><path fill="${w}" d="${small?`M56 62h16v22h24v13H72v8h18v13H72v6H56Z`:`M50 57.500h28v6h-8.500v25h23v10h-23v7h17v10h-17v9h-11v-61H50Z`}"/>`}
 const svg=(i,s=128)=>`<svg viewBox="0 0 128 128" width="${s}" height="${s}">${i}</svg>`;
-if(typeof module!='undefined')module.exports={hamlet,cstone,facade,flower,terr,svg};
+if(typeof module!='undefined')module.exports={hamlet,hameau,cstone,facade,flower,terr,svg};
